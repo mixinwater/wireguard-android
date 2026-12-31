@@ -2,7 +2,7 @@ module golang.zx2c4.com/wireguard/android
 
 go 1.23.1
 
-replace golang.zx2c4.com/wireguard => github.com/mixinwater/wireguard-go v0.0.0-20260716143144-a031bd0b5387
+replace golang.zx2c4.com/wireguard => github.com/mixinwater/wireguard-go v0.0.0-20261231072917-f0091bd43ec9
 
 require (
 	golang.org/x/sys v0.33.0
